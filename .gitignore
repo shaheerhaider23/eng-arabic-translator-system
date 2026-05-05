@@ -1,0 +1,17 @@
+# OS
+.DS_Store
+
+# Python
+.venv/
+**/.venv/
+
+# Model artifacts
+*.safetensors
+*.pt
+*.pth
+*.bin
+*.ckpt
+
+# Project data/model outputs
+model/eng_to_arabic/datasets/
+model/eng_to_arabic/dataset/
